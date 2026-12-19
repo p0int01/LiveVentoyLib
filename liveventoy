@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# One-command launcher for LiveVentoyLib.
+set -euo pipefail
+
+HERE="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PYTHON="${PYTHON:-python3}"
+
+if ! command -v "$PYTHON" >/dev/null 2>&1; then
+    echo "Error: python3 is required (Python 3.9 or newer)." >&2
+    exit 1
+fi
+
+# These commands are read-only and do not need administrator rights.
+NEEDS_ROOT=1
+for arg in "$@"; do
+    case "$arg" in
+        --dry-run|--help|-h|--list-drives|--list-isos|--version)
+            NEEDS_ROOT=0
+            ;;
+    esac
+done
+
+if [ "$NEEDS_ROOT" -eq 1 ] && [ "$(id -u)" -ne 0 ]; then
+    if ! command -v sudo >/dev/null 2>&1; then
+        echo "Error: administrator rights are needed, and sudo was not found." >&2
+        echo "Run this launcher as root instead." >&2
+        exit 1
+    fi
+    PYTHON_ABS="$(command -v "$PYTHON")"
+    exec sudo -- env "PYTHONPATH=$HERE" "$PYTHON_ABS" -m liveventoylib "$@"
+fi
+
+export PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PYTHON" -m liveventoylib "$@"

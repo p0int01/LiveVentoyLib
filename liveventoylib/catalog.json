@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "checked_on": "2026-12-19",
+  "ventoy": {
+    "version": "1.1.19",
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz",
+    "sha256": "7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9",
+    "size_bytes": 20287824
+  },
+  "size_options_gb": [4, 8, 12, 16, 32],
+  "categories": [
+    {
+      "id": "everyday",
+      "name": "Everyday Linux",
+      "summary": "Full desktop systems for daily use."
+    },
+    {
+      "id": "windows-like",
+      "name": "Windows Like",
+      "summary": "Linux desktops with a familiar Windows-style layout."
+    },
+    {
+      "id": "lightweight",
+      "name": "Lightweight",
+      "summary": "Smaller systems for older or low-power computers."
+    },
+    {
+      "id": "pentesting",
+      "name": "Pentesting",
+      "summary": "Security testing toolkits. Use them only on systems you own or are allowed to test."
+    },
+    {
+      "id": "rescue",
+      "name": "Rescue & Privacy",
+      "summary": "Repair disks, backup data, and protect your privacy."
+    }
+  ],
+  "isos": [
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu Desktop",
+      "version": "26.04.1 LTS",
+      "category": "everyday",
+      "filename": "ubuntu-26.04.1-desktop-amd64.iso",
+      "url": "https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso",
+      "size_bytes": 6482409472,
+      "sha256": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f",
+      "description": "Popular desktop Linux with GNOME. A good first choice for most PCs."
+    },
+    {
+      "id": "mint",
+      "name": "Linux Mint",
+      "version": "22.3 Cinnamon",
+      "category": "everyday",
+      "filename": "linuxmint-22.3-cinnamon-64bit.iso",
+      "url": "https://mirror.rackspace.com/linuxmint/iso/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
+      "size_bytes": 3091660800,
+      "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
+      "description": "Familiar desktop layout. Easy for people moving from Windows."
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora Workstation",
+      "version": "45",
+      "category": "everyday",
+      "filename": "Fedora-Workstation-Live-45-1.4.x86_64.iso",
+      "url": "https://download.fedoraproject.org/pub/fedora/linux/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+      "size_bytes": 2925092864,
+      "sha256": "68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb",
+      "description": "Modern GNOME desktop with current software."
+    },
+    {
+      "id": "zorinos",
+      "name": "Zorin OS",
+      "version": "18.2 Core",
+      "category": "windows-like",
+      "filename": "Zorin-OS-18.2-Core-64-bit.iso",
+      "url": "https://distro.ibiblio.org/zorinos/18/Zorin-OS-18.2-Core-64-bit.iso",
+      "size_bytes": 4227858432,
+      "sha256": "af074bb908490b31a9ccb0ae728b77a0928c8b53b35d0a527e772c94b01bbeac",
+      "description": "Windows-style layout and tools for people who want a familiar start."
+    },
+    {
+      "id": "kubuntu",
+      "name": "Kubuntu",
+      "version": "26.04.1 LTS",
+      "category": "windows-like",
+      "filename": "kubuntu-26.04.1-desktop-amd64.iso",
+      "url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso",
+      "size_bytes": 5072990208,
+      "sha256": "831e4d4bb85098339ba43d3502cd6619b27e76daf37246a084cd68a6413090b8",
+      "description": "Ubuntu with the KDE Plasma desktop. Easy to arrange like Windows."
+    },
+    {
+      "id": "lubuntu",
+      "name": "Lubuntu",
+      "version": "26.04.1 LTS",
+      "category": "lightweight",
+      "filename": "lubuntu-26.04.1-desktop-amd64.iso",
+      "url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso",
+      "size_bytes": 3927552000,
+      "sha256": "a8038585420f2270845549c6f493e0ec98e68d4b2c49571cbe500a4b5fab3062",
+      "description": "Lightweight Ubuntu with LXQt. Good for older computers."
+    },
+    {
+      "id": "antix",
+      "name": "antiX",
+      "version": "26.1 Full",
+      "category": "lightweight",
+      "filename": "antiX-26.1_x64-full.iso",
+      "url": "https://sourceforge.net/projects/antix-linux/files/Final/antiX-26.1/antiX-26.1_x64-full.iso/download",
+      "size_bytes": 2452619264,
+      "sha256": "293381af0b7c48399abe015da8f67d41fd34372b73c4aafcf53747fbaed22371",
+      "description": "Fast, light desktop for older or low-power computers."
+    },
+    {
+      "id": "parrot",
+      "name": "Parrot Security",
+      "version": "7.5",
+      "category": "pentesting",
+      "filename": "Parrot-security-7.5_amd64.iso",
+      "url": "https://download.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso",
+      "size_bytes": 7772276736,
+      "sha256": "37336807e077fa709fb4d8db75ada9dce0316b64e0badb046d21e0e99c369f97",
+      "description": "Security testing toolkit as a live system."
+    },
+    {
+      "id": "backbox",
+      "name": "BackBox Linux",
+      "version": "10",
+      "category": "pentesting",
+      "filename": "backbox-10-desktop-amd64.iso",
+      "url": "https://backbox.mirror.garr.it/backbox-10-desktop-amd64.iso",
+      "size_bytes": 6417041408,
+      "sha256": "466f6ad7ab17d97d80c1eb6ae8d3d4e6ad2fcac01b4f2cebac6639b02c97d1d2",
+      "description": "Ubuntu-based security testing distribution with many tools."
+    },
+    {
+      "id": "tails",
+      "name": "Tails",
+      "version": "7.19.1",
+      "category": "rescue",
+      "filename": "tails-amd64-7.19.1.iso",
+      "url": "https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso",
+      "size_bytes": 1897889792,
+      "sha256": "26722e1b1505997e10a661834f3c7d9c26b9da2970abae4fc27f6b97f2b29c0e",
+      "description": "Privacy-focused live system that sends network traffic through Tor."
+    },
+    {
+      "id": "gparted",
+      "name": "GParted Live",
+      "version": "1.8.1-6",
+      "category": "rescue",
+      "filename": "gparted-live-1.8.1-6-amd64.iso",
+      "url": "https://downloads.sourceforge.net/gparted/gparted-live-1.8.1-6-amd64.iso",
+      "size_bytes": 720371712,
+      "sha256": "d789c38779f0d6f7026c12f44c2c52a04f66e28a1aea7d51f3045ad1bbf28411",
+      "description": "Disk partitioning and repair tool."
+    },
+    {
+      "id": "clonezilla",
+      "name": "Clonezilla Live",
+      "version": "3.3.5-11",
+      "category": "rescue",
+      "filename": "clonezilla-live-3.3.5-11-amd64.iso",
+      "url": "https://free.nchc.org.tw/clonezilla-live/stable/clonezilla-live-3.3.5-11-amd64.iso",
+      "size_bytes": 526385152,
+      "sha256": "e6bea9a55c487f5990ebb6dded36e1275639430557f462136e9ea8f1b4d7deea",
+      "description": "Back up, restore, and clone disks and partitions."
+    }
+  ],
+  "presets": {
+    "4": {
+      "label": "Starter Mix",
+      "isos": ["tails", "gparted", "clonezilla"]
+    },
+    "8": {
+      "label": "Everyday Mix",
+      "isos": ["mint", "antix", "gparted", "clonezilla"]
+    },
+    "12": {
+      "label": "Balanced Mix",
+      "isos": ["kubuntu", "mint", "tails", "clonezilla"]
+    },
+    "16": {
+      "label": "Power Mix",
+      "isos": ["zorinos", "backbox", "tails", "gparted", "clonezilla"]
+    },
+    "32": {
+      "label": "Full Mix",
+      "isos": ["ubuntu", "zorinos", "kubuntu", "parrot", "tails", "gparted", "clonezilla"]
+    }
+  }
+}
